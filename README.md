@@ -1,4 +1,4 @@
-## TIG Welding Geometry Prediction using Machine Learning
+### TIG Welding Geometry Prediction using Machine Learning
 
 ## Project Overview
 
