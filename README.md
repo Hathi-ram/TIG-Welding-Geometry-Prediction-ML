@@ -85,7 +85,7 @@ The Extra Trees Regressor achieved the best performance among all tested models.
 
 ---
 
-## Model Performance
+### Model Performance
 
 | Model | R² Score | MAE | RMSE |
 |--------|---------:|----:|------:|
