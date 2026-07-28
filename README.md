@@ -122,7 +122,7 @@ pred_hidden_welding_output.csv
 
 ---
 
-## Project Structure
+### Project Structure
 
 ```
 TIG-Welding-Geometry-Prediction-ML/
