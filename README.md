@@ -1,6 +1,6 @@
 ### TIG Welding Geometry Prediction using Machine Learning
 
-## Project Overview
+### Project Overview
 
 This project develops a Machine Learning model to predict TIG welding bead geometry based on welding process parameters. The model learns the relationship between welding power and travel speed to estimate important weld geometry characteristics.
 
