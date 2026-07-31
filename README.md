@@ -8,7 +8,7 @@ The objective is to accurately predict welding geometry for unseen welding condi
 
 ---
 
-## Problem Statement
+### Problem Statement
 
 The training dataset contains both input parameters and corresponding welding geometry measurements.
 
